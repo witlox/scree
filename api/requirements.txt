@@ -1,6 +1,6 @@
 # Runtime dependencies for the Scree gateway (test-only deps are installed separately
 # in CI). Dependabot tracks these; the Dockerfile installs from here.
-fastapi>=0.168.3
+fastapi>=0.168.5
 uvicorn[standard]>=0.58.0
 httpx>=0.29.0
 pyyaml>=6.0.5
